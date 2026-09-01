@@ -1,0 +1,2 @@
+KAGGLE_USER = joaquinpenuelaparra
+KAGGLE_API_TOKEN=KGAT_84bebbb8b8d75069e0f81e79ac508981
