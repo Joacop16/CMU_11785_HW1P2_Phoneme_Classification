@@ -89,11 +89,10 @@ Kaggle leaderboard score for the final model: **0.86627**, rank 199.
 
 ```
 .
-├── hw1p2_phoneme_classification.ipynb   # data loading, model, training, inference
-├── results/
-│   └── run_summary.xlsx                 # summary of experiments
-├── assets/
-│   └── wandb_sweeps.png                 # hyperparameter sweep results
+├── Main.ipynb   # data loading, model, training, inference
+├── Run summary.xlsx                 # summary of experiments
+├── Wandb sweeps.png                 # hyperparameter sweep results
+├── Writeup.pdf #Instructions from the class.
 ├── LICENSE
 └── README.md
 ```
