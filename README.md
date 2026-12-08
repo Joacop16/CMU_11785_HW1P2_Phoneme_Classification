@@ -63,9 +63,9 @@ A Bayesian sweep in Weights & Biases (50 trials, 5 epochs each) explored:
 | Frequency mask width | 2, 4, 6, 8 |
 | Time mask width | 4, 8, 12, 16 |
 
-AdamW outperformed both Adam and SGD in the sweep. The summary of all runs is in [`results/run_summary.xlsx`](results/run_summary.xlsx).
+AdamW outperformed both Adam and SGD in the sweep. The summary of all runs is in [`run_summary.xlsx`](run_summary.xlsx).
 
-![W&B sweeps](assets/wandb_sweeps.png)
+![W&B sweeps](wandb_sweeps.png)
 
 ## Results
 
