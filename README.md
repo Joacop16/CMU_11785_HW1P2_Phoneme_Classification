@@ -90,8 +90,8 @@ Kaggle leaderboard score for the final model: **0.86627**, rank 199.
 ```
 .
 ├── Main.ipynb   # data loading, model, training, inference
-├── Run summary.xlsx                 # summary of experiments
-├── Wandb sweeps.png                 # hyperparameter sweep results
+├── run_summary.xlsx                 # summary of experiments
+├── wandb_sweeps.png                 # hyperparameter sweep results
 ├── Writeup.pdf #Instructions from the class.
 ├── LICENSE
 └── README.md
